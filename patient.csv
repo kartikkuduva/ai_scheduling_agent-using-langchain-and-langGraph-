@@ -1,0 +1,51 @@
+﻿PatientID,Name,DOB,Doctor,Location,Email
+1,Karthick,12-05-1998,Dr. Arun,BLR,Kartik@gmail.com
+2,kuduva,17-03-1992,Dr.Ajay,BLR,kuduva@gmail.com
+3,john,16-02-2003,Dr.vijay,TN,john@gmail.com
+4,smith,30/02/2002,Dr.vikram,PB,smith@gmail.com
+5,david,04-03-2001,Dr. kartik,BLR,david@gmail.com
+6,lee,15-04-1967,Dr.Anu ,MH,lee@gmail.com
+7,maria,23-03-2004,Dr.vijay,PB,maria@gmail.com
+8,gomez,04-06-2007,Dr. kartik,TN,gomez@gmail.com
+9,vikaas,09-04-1985,Dr. Ajay,TN,vikaas@gmail.com
+10,nandy,12-06-2002,Dr.vikram,BLR,nandy@gmail.com
+11,Anaya,16-09-2003,Dr. vijay,BLR,Anaya@gmail.com
+12,Aarav,23-07-1989,Dr. kartik,MH,Aarav@gmail.com
+13,Ishita,04-09-2002,Dr. Ajay,JK,Ishita@gmail.com
+14,Vivaan,29/2/2002,Dr. Anu,AP,vikaas@gmail.com
+15,Meera,17-02-2004,Dr. Arun,TS,Meera@gmail.com
+16,Arjun,12-03-1995,Dr. vijay,KL,Arjun@gmail.com
+17,Priya,31/04/1999,Dr. vikram,TN,vikaas@gmail.com
+18,Saanvi,03-03-2002,Dr. vijay,KL,Saanvi@gmail.com
+19,adtiya,05-02-2004,Dr. Ajay,TN,adtiya@gmail.com
+20,riya,05-07-2006,Dr. Anu,TRH,riya@gmail.com
+21,Rohan,08-03-2005,Dr. vijay,KL,rohan@gmail.com
+22,Kavya,05-09-1978,Dr. Ajay,KL,kavya@gmail.com
+23,siddharth,06-02-2001,Dr. Anu,TN,siddharth@gmail.com
+24,radhika,12-12-2012,Dr. Vikram,AP,radhika@gmail.com
+25,naveen,23-03-2003,Dr. Arun,TS,naveen@gmail.com
+26,sneha,04-07-2007,Dr. Vijay,MJH,sneha@gmail.com
+27,omkar,06-06-2006,Dr. kartik,GOA,omkar@gmail.com
+28,tanvi,05-05-1950,Dr. Ajay,BLR,tanvi@gmail.com
+29,harshith,07-07-2007,Dr.kartik,MH,harshith@gmail.com
+30,nandhini,09-03-2003,Dr. Anu,BLR,nandhini@gmail.com
+31,rahul,04-09-2003,Dr. Ajay,AP,rahul@gmail.com
+32,manish,14-02-2002,Dr. Anu,TS,manish@gmail.com
+33,pranav,11-02-2004,Dr. Arun,AP,pranav@gmail.com
+34,vikram,16-06-2002,Dr. Vijay,TN,vikram@gmail.com
+35,Devansh,17-08-2003,Dr. kartik,KL,Devansh@gmail.com
+36,aishwarya,11-03-2004,Dr. Anu,PY,aishwarya@gmail.com
+37,divya,15-03-2002,Dr. Vijay,TN,divya@gmail.com
+38,shreya,11-02-2002,Dr. Ajay,PY,shreya@gmail.com
+39,pooja,19-02-2003,Dr. Anu,PB,pooja@gmail.com
+40,lakshmi,16-02-2003,Dr. vijay,WB,lakshmi@gmail.com
+41,Anirudh,24-09-2002,Dr. kartik,KL,Anirudh@gmail.com
+42,rajesh,13-04-2003,Dr. ajay,WB,rajesh@gmail.com
+43,surya,15-02-2002,Dr. Anu,KL,surya@gmail.com
+44,kunal,12-06-2003,Dr. Vikram,BLR,kunal@gmail.com
+45,tejas,16-03-2002,Dr. Vikjay,KA,tejas@gmail.com
+46,harini,11-02-2002,Dr. Arun,TN,harini@gmail.com
+47,jyothi,16-09-2003,Dr. vikram,PY,jyothi@gmail.com
+48,neha,17-06-2004,Dr. kartik,TS,neha@gmail.com
+49,pallavi,13-01-2001,Dr.. vijay,PY,pallavi@gmail.com
+50,swathi,14-09-2002,Dr. Vijay,AP,swathi@gmail.com
